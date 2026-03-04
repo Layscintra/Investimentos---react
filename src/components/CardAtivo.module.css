@@ -1,0 +1,18 @@
+.card {
+  background-color: var(--fundo-card);
+  border-radius: 12px;
+  padding: 16px;
+  width: 220px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.5);
+  color: white;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.conteudo {
+  margin-top: 10px;
+}

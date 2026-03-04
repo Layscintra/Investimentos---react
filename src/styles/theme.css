@@ -1,0 +1,23 @@
+:root {
+  --alta: #27ae60;
+  --baixa: #e74c3c;
+  --fundo-card: #1e1e1e; /* card mais escuro */
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #000; /* FUNDO PRETO */
+  color: white;
+}
+
+.container {
+  padding: 20px;
+  text-align: center; /* centraliza o título */
+}
+
+.grid {
+  display: flex; /* muda de grid para flex */
+  justify-content: center; /* centraliza os cards */
+  gap: 20px;
+}
